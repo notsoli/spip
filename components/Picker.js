@@ -4,7 +4,7 @@ import { resetGame } from "../utils/gameState.js";
 const Picker = {
     state() {
         return {
-            date: new Date().toISOString().slice(0, 10),
+            date: "2026-02-02",
             difficulty: "hard",
         };
     },
@@ -25,7 +25,7 @@ const Picker = {
                             type: "date",
                             value: this.state.date,
                             min: "2025-08-18",
-                            max: "2026-01-03",
+                            max: "2026-02-02",
                             on: {
                                 change(e) {
                                     this.state.date = e.target.value;
